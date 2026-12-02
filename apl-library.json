@@ -1,0 +1,18 @@
+{
+  "name": "optimalt",
+  "version": "1.0.0",
+  "title": "مكتبة optimalt للغة APL",
+  "description": "النقل الأمثل للتعلم الآلي. كلمات عربية للغة APL تلف حزمة ot.",
+  "entry": "optimalt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pot"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "optimalt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-optimalt"
+}
