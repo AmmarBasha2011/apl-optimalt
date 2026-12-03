@@ -480,7 +480,6 @@ OPTIMALT_FUNCS = {
     "نقل_أمثل_باكيند_كوبي_باكيند_يماج": "ot.backend.CupyBackend.imag",
     "نقل_أمثل_باكيند_كوبي_باكيند_ينسوم": "ot.backend.CupyBackend.einsum",
     "نقل_أمثل_باكيند_كوبي_باكيند_ينف": "ot.backend.CupyBackend.inv",
-    "نقل_أمثل_باكيند_نورم_1_د_جاكس_جفب": "ot.backend.norm_1d_jax_jvp",
     "نقل_أمثل_باكيند_نومبي_باكيند": "ot.backend.NumpyBackend",
     "نقل_أمثل_باكيند_نومبي_باكيند_أدنى": "ot.backend.NumpyBackend.min",
     "نقل_أمثل_باكيند_نومبي_باكيند_أقصى": "ot.backend.NumpyBackend.max",
